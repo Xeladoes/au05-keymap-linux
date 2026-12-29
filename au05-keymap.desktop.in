@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=AU05 麦克风改键
+Comment=Ulanzi Vibe Key 按键与旋钮设置，点击保存并启用后生效
+Exec=/usr/bin/python3 -B "HOME_PLACEHOLDER/.local/share/au05-keymap/au05.py"
+Icon=audio-input-microphone-symbolic
+Terminal=false
+StartupNotify=false
+Categories=Utility;Accessibility;
+Keywords=AU05;Handy;Ulanzi;Vibe Key;麦克风;改键;

@@ -1,0 +1,15 @@
+[Unit]
+Description=AU05 keyboard and wheel mapping
+PartOf=graphical-session.target
+
+[Service]
+Type=exec
+ExecStart=/usr/bin/python3 -B %h/.local/share/au05-keymap/au05.py --daemon
+RuntimeDirectory=au05-keymap
+RuntimeDirectoryMode=0700
+Restart=on-failure
+RestartSec=2s
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=graphical-session.target
